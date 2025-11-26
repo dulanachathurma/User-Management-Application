@@ -1,0 +1,93 @@
+/* General App container */
+.App {
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  color: #1f2a44;
+}
+
+/* Header */
+.App-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 900px;
+  width: 100%;
+}
+
+/* Logo */
+.App-logo {
+  height: 12vmin;
+  pointer-events: none;
+  margin-bottom: 1.5rem;
+  transition: transform 0.5s ease;
+}
+
+.App-logo:hover {
+  transform: scale(1.1) rotate(10deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* Links */
+.App-link {
+  color: #2645ea;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.25s;
+}
+
+.App-link:hover {
+  color: #5998ff;
+}
+
+/* Buttons */
+.App-button {
+  background: #2645ea;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0.5rem;
+  transition: background 0.25s, transform 0.2s;
+}
+
+.App-button:hover {
+  background: #5998ff;
+  transform: translateY(-2px);
+}
+
+/* Keyframes */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .App {
+    padding: 1rem;
+  }
+
+  .App-logo {
+    height: 20vmin;
+  }
+}

@@ -1,0 +1,145 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(120deg, #f0f2f5 70%, #e3e6ea 100%);
+  color: #222;
+}
+
+/* Neumorphic Card */
+.neu-card {
+  background: #f4f8fb;
+  border-radius: 24px;
+  box-shadow: 8px 8px 32px #d1d9e6, -8px -8px 32px #ffffff;
+  padding: 2.5rem;
+  transition: box-shadow 0.25s, transform 0.18s;
+  animation: appear-in 0.8s cubic-bezier(.68, -0.55, .27, 1.55);
+}
+
+.neu-card:hover {
+  box-shadow: 12px 12px 36px #d1d9e6, -12px -12px 36px #ffffff;
+  transform: translateY(-3px);
+}
+
+@keyframes appear-in {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Card Content */
+.neu-title {
+  font-weight: bold;
+  color: #222b45;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.neu-username {
+  color: #728197;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.label-title {
+  color: #4c5c72;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.03em;
+}
+
+.value-info {
+  color: #24325f;
+  font-size: 1.08rem;
+  font-weight: 400;
+}
+
+/* Divider */
+.section-divider {
+  border: none;
+  border-top: 1.5px solid #e1e8ef;
+  margin: 18px 0;
+}
+
+/* Buttons */
+.neu-btn {
+  background: #4361ee;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  font-weight: 600;
+  padding: 0.6rem 1.8rem;
+  margin-right: 1rem;
+  margin-top: 1.5rem;
+  box-shadow: 2px 2px 8px #b8c6db, -2px -2px 8px #ffffff;
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.neu-btn:hover {
+  background: #222b45;
+  box-shadow: 4px 4px 16px #b8c6db, -4px -4px 16px #ffffff;
+  transform: translateY(-2px);
+}
+
+.neu-btn.secondary {
+  background: #b5179e;
+}
+
+.neu-btn.secondary:hover {
+  background: #72026a;
+}
+
+.neu-btn.danger {
+  background: #ef233c;
+}
+
+.neu-btn.danger:hover {
+  background: #ba181b;
+}
+
+/* User Avatar */
+.user-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.user-avatar-inner {
+  background: linear-gradient(135deg, #6b8afd 60%, #2753f3 100%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 4px 16px #bcd8ed57, 0 1px 4px #2753f315;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .neu-card {
+    padding: 2rem;
+  }
+  .user-avatar-inner {
+    width: 60px;
+    height: 60px;
+    font-size: 1.8rem;
+  }
+  .neu-title {
+    font-size: 1.2rem;
+  }
+  .neu-username, .value-info {
+    font-size: 0.95rem;
+  }
+}
